@@ -17,8 +17,8 @@ a {
 nav a:hover,
 address a:hover {
   color: #4d5ae5;
-  list-style: none;
 }
+
 header {
   display: flex;
   justify-content: space-between;
@@ -26,6 +26,7 @@ header {
   padding: 15px 20px;
   border-radius: 8px;
   background-color: #f5f5f5;
+  border-bottom: 1px solid #e7e9fc;
 }
 
 header .logo {
@@ -74,23 +75,41 @@ header address a {
   font-size: 18px;
   color: #4d5ae5;
   letter-spacing: 3%;
+  
 }
 .logo .logo-accent {
   color: #2e2f42;
+}
+
+.logo-accent-active {
+  color: #f4f4fd;
+}
+
+.container {
+  max-width: 1158px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.section {
+  padding: 120px 0;
+  margin: 0;
 }
 
 .hero {
   background-color: #2e2f42;
   color: white;
   text-align: center;
-  padding: 100px 20px;
+  padding: 120px 20px;
   line-height: 1.5;
 }
+
 .hero h1 {
   font-size: 56px;
-  margin-bottom: 20px;
+  margin-bottom: 48px;
   line-height: 1.5;
 }
+
 .btn {
   background-color: #404bbf;
   color: white;
@@ -116,13 +135,13 @@ header address a {
   line-height: 1.5;
   font-size: 20px;
 }
+
 .team {
   background-color: #f4f4fd;
 }
 .ourteam {
   font-size: 36px;
   font-weight: 700;
-  font-style: bold;
   line-height: 1.5;
   letter-spacing: 2%;
   text-align: center;
@@ -130,7 +149,6 @@ header address a {
 .team ul {
   list-style: none;
   display: flex;
-
   gap: 20px;
   padding: 0;
   justify-content: center;
@@ -153,7 +171,6 @@ header address a {
 .ourport {
   font-size: 36px;
   font-weight: 700;
-  font-style: bold;
   line-height: 1.5;
   letter-spacing: 2%;
   text-align: center;
@@ -163,12 +180,14 @@ header address a {
   line-height: 1.5;
 }
 
+.portfolio li {
+  border-bottom: 1px solid #e7e9fc;
+  padding-bottom: 16px;
+}
+
 .footer {
   background-color: #2e2f42;
   color: #f4f4fd;
   padding: 40px 20px;
   text-align: left;
-}
-.logo-accent-active {
-  color: #f4f4fd;
 }
